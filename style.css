@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-image: url(img/رايق.jpg);
+    background-size: cover;
+    background-position: center;
+    background-image: opacity(30%);
+    background-image: blur(5px);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem;
+    max-width:1200px;
+}
+.link ul{
+    display: flex;
+    list-style-type: circle;
+    gap: 5rem;
+
+}
+.link a{
+    text-decoration: wavy;
+    color: rgb(238, 255, 4);
+}
+
+.link a:hover{
+    text-decoration: wavy;
+    color: rgb(91, 20, 119);
+}
+hr{
+    color: black;
+    scrollbar-color: red;
+    opacity: 30%;
+}
+.b{
+    border: 0;
+    padding-right: -30px ;
+    background-color: aqua;
+    border-radius: 10px 10px 5px 5px;
+    cursor: pointer;
+    font-size: 16px;
+    align-content: center;
+}
+.b{
+    align-content: center;
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    text-decoration: aliceblue;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 300px;
+    text-align: center;
+}
+aside{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+}
+.b:hover{
+    background-color: rgb(91, 20, 119);
+    color: white;
+}
+div img{
+    width: 30px;
+    height: 30px;
+    margin: 0 5px;
+    justify-content: space-between;
+    margin-bottom: -10px;
+}
+h4:hover{
+    color: rgb(91, 20, 119);
+    
+}
+h4{
+    color: rgb(0, 174, 255);
+}
