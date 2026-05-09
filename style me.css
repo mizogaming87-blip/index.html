@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #117791;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1 {
+    color: #333;
+    border: 50%;
+    border-color: #333;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: aqua;
+}
+img {
+    width: 300px;
+    height: auto;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    justify-content: space-between;
+    
+}
+img:hover {
+    transform: scale(3);
+    transition: transform 0.3s ease;
+    z-index: 1000;
+    position: relative;
+}
